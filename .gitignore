@@ -1,0 +1,11 @@
+# supplied course data and raw downloads are not part of the repository
+data/
+cache/
+__pycache__/
+*.pyc
+# course files and Moodle-only answers
+HW4_handout.md
+SUBMISSION.md
+README (1).md
+check_tables.py
+answers.md
